@@ -43,6 +43,26 @@ jupyter lab
 
 The course is deployed as a Jupyter Book at: https://vkoul.github.io/ab-test-practice/
 
+## How to Learn from This Course
+
+### Recommended Workflow (per week)
+
+1. **Study Notes first** — Read actively, not passively. Run every code cell, change the parameters, see what breaks. The notes are designed as worked examples, not lectures.
+2. **Attempt the Assignment blind** — Don't look at the solution. The assignments have progressive hints (expandable sections) — try without hints first, then use them if stuck. Struggle is where learning happens.
+3. **Compare with the Solution** — Don't just check if your answer matches. Look at *how* the solution structures the analysis, communicates results, and makes decisions. The narrative matters as much as the code.
+4. **Self-assess with 30 Critical Questions** — After all 4 weeks, answer from memory. The answer reference guide (at the bottom) tells you where each concept lives if you need to revisit.
+
+### Tips
+
+- **Do the weeks in order** — each builds on the previous (Week 2 assumes you can do Week 1's analysis, Week 3 assumes you know validity threats, etc.)
+- **Write the stakeholder responses seriously** — the communication exercises (especially Week 3 with "Max") are where most practitioners actually fail in practice
+- **Pay attention to the decision framework** — the course's real value isn't the formulas (those are googleable), it's the structured thinking: when to ship, when to wait, when to kill
+- **Revisit Week 2's full checklist** after finishing all 4 weeks — by then you'll appreciate why each step exists
+
+### Time Estimate
+
+~2-3 hours per week if you do everything thoroughly. A focused learner can complete the full course in a weekend.
+
 ## Prerequisites
 
 - Python basics (pandas, numpy)
