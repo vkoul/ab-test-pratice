@@ -43,3 +43,7 @@ jupyter lab
 - Python basics (pandas, numpy)
 - Basic statistics (mean, variance, distributions)
 - No prior A/B testing experience required — the study notes cover everything
+
+## Disclaimer
+
+This course was created with the assistance of AI (Claude by Anthropic). While the content has been reviewed for accuracy, the statistical formulas verified, and the code tested, it is provided as an educational resource "as is." The fictional company (FamilyNest), scenarios, and datasets are entirely synthetic. Always validate approaches against your own domain context before applying them in production.

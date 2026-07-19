@@ -96,7 +96,7 @@ z_alpha = 1.96           # for α = 0.05, two-sided
 z_beta = 0.84            # for power = 0.80
 
 n = ((z_alpha + z_beta)**2 * (p1*(1-p1) + p2*(1-p2))) / (p2 - p1)**2
-print(f"Need {math.ceil(n):,} users per group")  # ~61,600
+print(f"Need {math.ceil(n):,} users per group")  # ~61,000
 ```
 
 ### Duration

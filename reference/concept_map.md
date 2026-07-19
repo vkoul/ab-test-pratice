@@ -23,12 +23,12 @@
     │               │          │               │          │               │
     │               │          │               │          │               │
     ▼               ▼          ▼               ▼          ▼               ▼
-┌────────┐   ┌─────────┐ ┌─────────┐  ┌─────────┐ ┌─────────┐  ┌─────────┐
-│Target  │   │Sample   │ │SRM/     │  │Peeking  │ │T-test   │  │Launch   │
-│Guardrail│   │Size     │ │Balance  │  │Problem  │ │P-value  │  │No-Launch│
-│Informative│   │Duration │ │Targeting│  │Novelty  │ │CI       │  │Iterate  │
-└────────┘   └─────────┘ │SUTVA    │  │Effects  │ │Rel Lift │  └─────────┘
-                          └─────────┘  └─────────┘ └─────────┘
+┌───────────┐ ┌─────────┐ ┌─────────┐  ┌─────────┐ ┌─────────┐  ┌─────────┐
+│Target     │ │Sample   │ │SRM/     │  │Peeking  │ │T-test   │  │Launch   │
+│Guardrail  │ │Size     │ │Balance  │  │Problem  │ │P-value  │  │No-Launch│
+│Informative│ │Duration │ │Targeting│  │Novelty  │ │CI       │  │Iterate  │
+└───────────┘ └─────────┘ │SUTVA    │  │Effects  │ │Rel Lift │  └─────────┘
+                           └─────────┘  └─────────┘ └─────────┘
 ```
 
 ---

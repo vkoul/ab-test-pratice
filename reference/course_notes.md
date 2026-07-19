@@ -115,6 +115,24 @@ Duration (days) = (n_per_variant × number_of_variants) / daily_eligible_traffic
 
 **Mitigation:** Cluster randomization (randomize by geography or time), or accept the bias and note it.
 
+### 1.10 Intent-to-Treat (ITT) vs As-Treated Analysis
+
+**Intent-to-Treat (ITT):** Analyze users based on their *assigned* group, regardless of whether they actually received the treatment.
+
+**As-Treated:** Analyze users based on what they *actually experienced* (e.g., only include users who saw the new feature).
+
+**Why ITT is preferred in A/B testing:**
+- Preserves randomization — comparing assigned groups keeps the statistical guarantees intact
+- Avoids selection bias — users who engage with the treatment may differ systematically from those who don't
+- Reflects real-world impact — not everyone will engage with a feature; ITT shows the average effect on the eligible population
+
+**When As-Treated might be appropriate:**
+- Debugging: Understanding why ITT showed no effect (was it because nobody saw the feature?)
+- Dosage analysis: Understanding the effect *conditional on exposure* (acknowledged as observational, not causal)
+- Never for the primary decision — always report ITT as the main result
+
+**Example:** You ship a new onboarding tip. 60% of treatment users actually read it. ITT compares all treatment users (readers + non-readers) to control. As-treated would compare only readers to control — but readers might be more motivated hosts who would have succeeded anyway.
+
 ---
 
 ## Week 2: Handling Test Validity Threats

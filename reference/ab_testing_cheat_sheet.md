@@ -57,7 +57,7 @@ def sample_size(baseline, mde_relative, alpha=0.05, power=0.80):
     return math.ceil(n)
 
 # Example: baseline=0.20, detect 5% relative lift
-n = sample_size(0.20, 0.05)  # ~62,000 per variant
+n = sample_size(0.20, 0.05)  # ~61,000 per variant
 ```
 
 ### Test Duration
@@ -111,7 +111,7 @@ chi2, p_value = chisquare(observed, f_exp=expected)
 # p < 0.05 → imbalance detected (investigate!)
 ```
 
-### Confidence Interval (relative lift)
+### Confidence Interval (absolute difference)
 ```python
 def get_ci(mean_t, mean_c, n_t, n_c, ci=0.95):
     sd = ((mean_t*(1-mean_t))/n_t + (mean_c*(1-mean_c))/n_c)**0.5
